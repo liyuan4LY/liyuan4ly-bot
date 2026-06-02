@@ -13,7 +13,26 @@
 	"upload_source_maps": true,
 	"compatibility_flags": [
 		"nodejs_compat"
-	]
+	],
+	"kv_namespaces": [
+		{
+			"binding": "CHAT_KV",
+			"id": "7015dfac1100453d8f58af9136ac11b8"
+		}
+	],
+	/**
+	 * Cron Triggers
+	 * 表达式格式: 分 时 日 月 周(UTC 时区)
+	 * 北京时间 = UTC + 8 小时
+	 *   "0 0 * * *"   = UTC 00:00 = 北京 08:00 → 早安推送
+	 *   "10 14 * * *" = UTC 14:10 = 北京 22:10 → 晚间推送
+	 */
+	"triggers": {
+		"crons": [
+			"0 0 * * *",
+			"10 14 * * *"
+		]
+	}
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement

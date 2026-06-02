@@ -165,3 +165,8 @@ dist
 .env*
 !.env.example
 .wrangler/
+
+# 项目内部文档 / AI 协作文件，不进公开仓库
+docs/
+README.md
+CLAUDE.md
